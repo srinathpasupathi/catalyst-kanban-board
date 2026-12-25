@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "targets": ["board_api"],
+    "ignore": [],
+    "source": "functions"
+  }
+}

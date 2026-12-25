@@ -1,0 +1,9 @@
+{
+  "name": "Example Team",
+  "columns": [
+    { "id": "todo", "name": "To do" },
+    { "id": "doing", "name": "Doing", "limit": 3 },
+    { "id": "review", "name": "Review", "limit": 2 },
+    { "id": "done", "name": "Done" }
+  ]
+}

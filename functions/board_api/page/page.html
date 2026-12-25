@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Board</title>
+<style>/*style*/</style>
+</head>
+<body>
+<header>
+  <h1 id="title">Board</h1>
+  <p id="who" class="row" hidden><span id="name"></span> <button id="forget" type="button" class="plain">Forget my key</button></p>
+</header>
+<main>
+  <p id="notice" role="status"></p>
+  <form id="key-form" hidden>
+    <label>Your access key
+      <input name="key" type="password" autocomplete="off" required>
+    </label>
+    <p class="small">You get the key from whoever runs this board. It stays in this browser tab until you close it.</p>
+    <button>Open</button>
+  </form>
+  <p id="help" class="small" hidden>Drag a card, or use its Move button. With the keyboard: Shift and an arrow key move the card that has the focus.</p>
+  <div id="board" hidden></div>
+</main>
+
+<dialog id="card-dialog" aria-labelledby="card-heading">
+  <h2 id="card-heading"></h2>
+  <p id="card-notice" class="bad" role="alert"></p>
+  <div id="conflict" class="box" hidden>
+    <p><strong>What is saved now</strong></p>
+    <p id="their-title"></p>
+    <p id="their-text" class="lines"></p>
+    <p id="their-person" class="small"></p>
+    <p class="small">Your own text is still in the fields below. Nothing of it was saved or lost.</p>
+    <div class="row"><button id="keep-mine" type="button">Save mine instead</button> <button id="take-theirs" type="button" class="plain">Use the saved one</button></div>
+  </div>
+  <form id="card-form">
+    <label>Title <input name="title" maxlength="150" autocomplete="off" required></label>
+    <label>Text <textarea name="text" maxlength="5000"></textarea></label>
+    <label>Person <select name="assignee"></select></label>
+    <div class="row"><button id="save-card">Save</button> <button id="close-card" type="button" class="plain">Close</button> <button id="archive-card" type="button" class="plain">Archive</button></div>
+  </form>
+  <details id="history"><summary>History</summary><ol id="history-list" class="list"></ol></details>
+</dialog>
+
+<dialog id="move-dialog" aria-labelledby="move-heading">
+  <h2 id="move-heading"></h2>
+  <form id="move-form">
+    <label>Column <select name="column"></select></label>
+    <label>Place <select name="spot"></select></label>
+    <div class="row"><button>Move</button> <button id="close-move" type="button" class="plain">Cancel</button></div>
+  </form>
+</dialog>
+<script>/*script*/</script>
+</body>
+</html>
