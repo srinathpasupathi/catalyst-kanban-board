@@ -4,6 +4,8 @@ A small kanban board for a team on Catalyst by Zoho, with columns, cards, limits
 
 I work on Catalyst at Zoho. This is my own example, not an official Zoho product.
 
+**About Catalyst by Zoho:** it is an [agent-ready, full-stack cloud](https://catalyst.zoho.com/). One project brings front-end hosting, functions, app hosting, databases, file storage, sign-in, jobs, events and AI services. Coding agents can work with it through [agent skills](https://catalyst.zoho.com/catalyst-agent-skills.html), an [MCP server](https://docs.catalyst.zoho.com/en/ai-toolkit/catalyst-mcp-server/overview/) and a [CLI mode without prompts](https://docs.catalyst.zoho.com/en/ai-toolkit/ni-cli/motivation/).
+
 - **Moves at the same moment all count.** Everyone sees the same order, and a move saves one row, never a new number for every card.
 - **Two people edit the same card:** the second one sees both texts side by side and decides. Nothing that was typed is lost.
 - **A column can have a limit.** It holds, also when many cards arrive at once.
